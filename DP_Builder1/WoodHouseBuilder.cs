@@ -2,58 +2,60 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace DP_Builder1
+namespace DesignPatterns.Builder
 {
     public class WoodHouseBuilder : IHouseBuilder
     {
 
         private House _woodHouse;
-        private StringBuilder _houseInfo;
 
-        // Constructor initializes the product and
-        // the StringBuilder for accumulating house information.
         public WoodHouseBuilder()
         {
             _woodHouse = new House();
-            _houseInfo = new StringBuilder();
         }
 
         public void BuildWalls()
         {
-            _houseInfo.AppendLine("Wooden Walls are built.");
+            _woodHouse.SetHasWalls(true);
+            Console.WriteLine("Wooden Walls are built.");
         }
 
         public void BuildDoors()
         {
-            _houseInfo.AppendLine("Wooden Doors are built.");
+            _woodHouse.SetHasDoors(true);
+            Console.WriteLine("Wooden Doors are built.");
         }
 
         public void BuildGarage()
         {
-            _houseInfo.AppendLine("Wooden Garage like a shack is built.");
+            _woodHouse.SetHasGarage(true);
+            Console.WriteLine("Garage is built.");
         }
 
         public void BuildGarden()
         {
-            _houseInfo.AppendLine("Garden with wooden pavement is built.");
+            _woodHouse.SetHasGarden(true);
+            Console.WriteLine("Garden with wooden pavement is built.");
         }
 
         public void BuildSwimPool()
         {
-            _houseInfo.AppendLine("A hole has been dug up and water was poured," +
+            _woodHouse.SetHasSwimPool(true);
+            Console.WriteLine(
+            "A hole has been dug up and water was poured," +
                 " in good distance from the house" +
                 " so that it doesn't sponge moist.");
         }
 
         public void BuildWindows()
         {
-            _houseInfo.AppendLine("Wooden Windows are built.");
+            _woodHouse.SetHasWindows(true);
+            Console.WriteLine("Wooden Windows are built.");
         }
 
 
         public void Reset()
         {
-            _houseInfo.Clear();
             _woodHouse = new House();
         }
 
@@ -61,6 +63,7 @@ namespace DP_Builder1
         // needed, it sets the info to the product and returns it.
         public House GetProduct()
         {
+            Reset();
             _woodHouse.SetHouseInfo(_houseInfo.ToString());
             return _woodHouse;
         }
