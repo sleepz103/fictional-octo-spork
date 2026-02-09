@@ -6,12 +6,12 @@ internal class Program
     {
         // Bad example
         // so many parameters, and their meaning is unknown
-        House house1 = new House(true, true, false, false, true);
-        house1.BuildHouse();
+        BadHouse house1 = new BadHouse(true, true, false, false, true);
+        house1.BuildBadHouse();
         
         // change in their order is barely noticeable
-        House house2 = new House(true, true, true, true, true);
-        house2.BuildHouse();
+        BadHouse house2 = new BadHouse(true, true, true, true, true);
+        house2.BuildBadHouse();
 
         Console.ReadLine();
     }

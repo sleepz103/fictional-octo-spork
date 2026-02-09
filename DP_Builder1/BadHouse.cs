@@ -5,7 +5,7 @@ using System.Text;
 
 namespace DP_Builder1
 {
-    public class House
+    public class BadHouse
     {
         private bool _windows;
         private bool _doors;
@@ -14,7 +14,7 @@ namespace DP_Builder1
         private bool _hasGarden;
 
 
-        public House(bool windows, bool doors, bool hasGarage, bool hasSwimPool, bool hasGarden)
+        public BadHouse(bool windows, bool doors, bool hasGarage, bool hasSwimPool, bool hasGarden)
         {
             _windows = windows;
             _doors = doors;
@@ -24,7 +24,7 @@ namespace DP_Builder1
         }
 
 
-        public void BuildHouse()
+        public void BuildBadHouse()
         {
             if (_windows)
             {
