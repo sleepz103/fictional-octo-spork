@@ -15,18 +15,20 @@ namespace DesignPatterns.Builder
 
         public void BuildFullFeaturedHouse()
         {
-            _woodHouseBuilder.BuildWalls();
-            _woodHouseBuilder.BuildDoors();
-            _woodHouseBuilder.BuildGarage();
-            _woodHouseBuilder.BuildGarden();
-            _woodHouseBuilder.BuildSwimPool();
-            _woodHouseBuilder.BuildWindows();
+            _woodHouseBuilder
+                .BuildWalls()
+                .BuildDoors()
+                .BuildGarage()
+                .BuildGarden()
+                .BuildSwimPool()
+                .BuildWindows();
         }
 
         public void BuildMinimalHouse()
         {
-            _woodHouseBuilder.BuildWalls();
-            _woodHouseBuilder.BuildDoors();
+            _woodHouseBuilder
+                .BuildWalls()
+                .BuildDoors();
 
         }
     }
