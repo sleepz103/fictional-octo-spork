@@ -69,7 +69,7 @@ namespace DesignPatterns.Builder
         {
             House result = _woodHouse;
             Reset();
-            return _woodHouse;
+            return result;
         }
     }
 }
