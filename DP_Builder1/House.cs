@@ -47,5 +47,21 @@ namespace DesignPatterns.Builder
         {
             _hasWindows = hasWindows;
         }
+
+        public string HouseInfo
+        {
+            get
+            {
+                StringBuilder sb = new StringBuilder();
+                sb.AppendLine("House info:");
+                sb.AppendLine($"Has walls: {_hasWalls}");
+                sb.AppendLine($"Has doors: {_hasDoors}");
+                sb.AppendLine($"Has garage: {_hasGarage}");
+                sb.AppendLine($"Has garden: {_hasGarden}");
+                sb.AppendLine($"Has swim pool: {_hasSwimPool}");
+                sb.AppendLine($"Has windows: {_hasWindows}");
+                return sb.ToString();
+            }
+        }
     }
 }
