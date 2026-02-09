@@ -4,9 +4,10 @@ using System.Text;
 
 namespace DP_Builder1
 {
-    public interface HouseBuilder
+    public interface IHouseBuilder
     {
         public void Reset();
+        public void BuildWalls();
         public void BuildWindows();
         public void BuildDoors();
         public void BuildGarage();
