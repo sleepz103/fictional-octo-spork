@@ -7,6 +7,7 @@ namespace DesignPatterns.Builder
 {
     public class BadHouse
     {
+        private bool _walls;
         private bool _windows;
         private bool _doors;
         private bool _hasGarage;
@@ -14,8 +15,9 @@ namespace DesignPatterns.Builder
         private bool _hasGarden;
 
 
-        public BadHouse(bool windows, bool doors, bool hasGarage, bool hasSwimPool, bool hasGarden)
+        public BadHouse(bool walls,bool windows, bool doors, bool hasGarage, bool hasSwimPool, bool hasGarden)
         {
+            _walls = walls;
             _windows = windows;
             _doors = doors;
             _hasGarage = hasGarage;
