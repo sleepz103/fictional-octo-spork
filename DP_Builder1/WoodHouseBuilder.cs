@@ -10,6 +10,8 @@ namespace DP_Builder1
         private House _woodHouse;
         private StringBuilder _houseInfo;
 
+        // Constructor initializes the product and
+        // the StringBuilder for accumulating house information.
         public WoodHouseBuilder()
         {
             _woodHouse = new House();
@@ -55,6 +57,8 @@ namespace DP_Builder1
             _woodHouse = new House();
         }
 
+        // The String Builder accoumulates info and when it has all info
+        // needed, it sets the info to the product and returns it.
         public House GetProduct()
         {
             _woodHouse.SetHouseInfo(_houseInfo.ToString());
