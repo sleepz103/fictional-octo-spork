@@ -14,43 +14,49 @@ namespace DesignPatterns.Builder
             _woodHouse = new House();
         }
 
-        public void BuildWalls()
+        public IHouseBuilder BuildWalls()
         {
             _woodHouse.SetHasWalls(true);
             Console.WriteLine("Wooden Walls are built.");
+            return this;
         }
 
-        public void BuildDoors()
+        public IHouseBuilder BuildDoors()
         {
             _woodHouse.SetHasDoors(true);
             Console.WriteLine("Wooden Doors are built.");
+            return this;
         }
 
-        public void BuildGarage()
+        public IHouseBuilder BuildGarage()
         {
             _woodHouse.SetHasGarage(true);
             Console.WriteLine("Garage is built.");
+            return this;
         }
 
-        public void BuildGarden()
+        public IHouseBuilder BuildGarden()
         {
             _woodHouse.SetHasGarden(true);
             Console.WriteLine("Garden with wooden pavement is built.");
+            return this;
         }
 
-        public void BuildSwimPool()
+        public IHouseBuilder BuildSwimPool()
         {
             _woodHouse.SetHasSwimPool(true);
             Console.WriteLine(
             "A hole has been dug up and water was poured," +
                 " in good distance from the house" +
                 " so that it doesn't sponge moist.");
+            return this;
         }
 
-        public void BuildWindows()
+        public IHouseBuilder BuildWindows()
         {
             _woodHouse.SetHasWindows(true);
             Console.WriteLine("Wooden Windows are built.");
+            return this;
         }
 
 
@@ -59,12 +65,10 @@ namespace DesignPatterns.Builder
             _woodHouse = new House();
         }
 
-        // The String Builder accoumulates info and when it has all info
-        // needed, it sets the info to the product and returns it.
         public House GetProduct()
         {
+            House result = _woodHouse;
             Reset();
-            _woodHouse.SetHouseInfo(_houseInfo.ToString());
             return _woodHouse;
         }
     }
