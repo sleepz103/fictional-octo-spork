@@ -2,12 +2,12 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace DP_Builder1
+namespace DesignPatterns.Builder
 {
     public class Director
     {
-        private WoodHouseBuilder _woodHouseBuilder;
-        public Director(WoodHouseBuilder woodHouseBuilder)
+        private IHouseBuilder _woodHouseBuilder;
+        public Director(IHouseBuilder woodHouseBuilder)
         {
             _woodHouseBuilder = woodHouseBuilder;
         }
