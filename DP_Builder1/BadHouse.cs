@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Text;
 
-namespace DP_Builder1
+namespace DesignPatterns.Builder
 {
     public class BadHouse
     {
