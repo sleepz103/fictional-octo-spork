@@ -11,24 +11,26 @@ namespace OOP.TicTacToe
         private int userInput;
         public int GetMove()
         {
-            try
+            while (true)
             {
-                int userInput = int.Parse(Console.ReadLine());
-                if (userInput < MIN_INPUT || userInput > MAX_INPUT)
+                try
                 {
-                    throw new Exception($"Input must be a number from {MIN_INPUT} to {MAX_INPUT}.");
+                    int userInput = int.Parse(Console.ReadLine());
+                    if (userInput < MIN_INPUT || userInput > MAX_INPUT)
+                    {
+                        throw new Exception($"Input must be a number from {MIN_INPUT} to {MAX_INPUT}.");
+                    }
+                    return userInput;
                 }
-                return userInput;
+                catch (FormatException)
+                {
+                    Console.WriteLine($"Invalid input. Please enter a valid number from {MIN_INPUT} to {MAX_INPUT}.");
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine(ex.Message);
+                }
             }
-            catch (FormatException)
-            {
-                Console.WriteLine($"Invalid input. Please enter a valid number from {MIN_INPUT} to {MAX_INPUT}.");
-            }
-            catch (Exception ex)
-            {
-                Console.WriteLine(ex.Message);
-            }
-            return 0;
         }
     }
 }
