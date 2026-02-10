@@ -1,4 +1,3 @@
 <Solution>
-  <Project Path="../OOP.TicTacToeTest/OOP.TicTacToeTest.csproj" />
   <Project Path="OOP.TicTacToe.csproj" />
 </Solution>
