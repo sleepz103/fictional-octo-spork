@@ -6,9 +6,9 @@ namespace OOP.TicTacToe
 {
     public class PlayerUI
     {
-        const int MIN_INPUT = 1;
-        const int MAX_INPUT = 9;
-        int userInput;
+        private const int MIN_INPUT = 1;
+        private const int MAX_INPUT = 9;
+        private int userInput;
         public int GetMove()
         {
             try
@@ -18,6 +18,7 @@ namespace OOP.TicTacToe
                 {
                     throw new Exception($"Input must be a number from {MIN_INPUT} to {MAX_INPUT}.");
                 }
+                return userInput;
             }
             catch (FormatException)
             {
@@ -27,8 +28,7 @@ namespace OOP.TicTacToe
             {
                 Console.WriteLine(ex.Message);
             }
-            return userInput;
-
+            return 0;
         }
     }
 }
