@@ -38,12 +38,29 @@ namespace OOP.TicTacToe
                     if (_board.IsCellAvailable(currentPlayerMove))
                     {
                         _board.PlaceSymbol(currentPlayerMove, _currentPlayer.Symbol);
+                        validInput = true;
                     }
                     else
                     {
                         Console.WriteLine("Space already occupied. Choose different space.");
                     }
                 }
+                validInput = false;
+
+                if (CheckWinner())
+                {
+                    _display.ShowBoard(_board);
+                    _display.ShowMessage($"Player {_currentPlayer.Symbol} wins!");
+                    break;
+                }
+                if (CheckDraw())
+                {
+                    _display.ShowBoard(_board);
+                    _display.ShowMessage("It's a draw.");
+                    break;
+                }
+
+                SwitchPlayer();
 
             }
         }
