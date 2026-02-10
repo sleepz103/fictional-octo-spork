@@ -6,13 +6,10 @@ namespace OOP.TicTacToe
 {
     public class Player
     {
-
-        private char _symbol;
-
-        public char Symbol { get => _symbol; init => _symbol = value; }
+        public char Symbol { get; }
         public Player(char symbol)
         {
-            _symbol = symbol;
+            Symbol = symbol;
         }
     }
 }
