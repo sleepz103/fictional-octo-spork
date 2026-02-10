@@ -12,6 +12,7 @@ namespace OOP.TicTacToe
         private Board _board;
         private Display _display;
         private Player _currentPlayer;
+        private PlayerUI _playerUI;
 
         public GameController() 
         {
@@ -19,12 +20,32 @@ namespace OOP.TicTacToe
             _player2 = new Player('O');
             _board = new Board();
             _display = new Display();
+            _playerUI = new PlayerUI();
             _currentPlayer = _player1;
         }
 
         public void StartGame()
         {
+            bool validInput = false;
 
+            while(true)
+            {
+                _display.ShowBoard(_board);
+                while(!validInput)
+                {
+                    _display.ShowTurn(_currentPlayer);
+                    int currentPlayerMove = _playerUI.GetMove() - 1;
+                    if (_board.IsCellAvailable(currentPlayerMove))
+                    {
+                        _board.PlaceSymbol(currentPlayerMove, _currentPlayer.Symbol);
+                    }
+                    else
+                    {
+                        Console.WriteLine("Space already occupied. Choose different space.");
+                    }
+                }
+
+            }
         }
 
         public bool CheckWinner()
