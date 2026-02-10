@@ -6,7 +6,8 @@ namespace OOP.TicTacToe
 {
     public class Board
     {
-        private char[] _cells = new char[9];
+        private const int FIELD_SIZE = 9;
+        private char[] _cells = new char[FIELD_SIZE];
 
         public Board()
         {
