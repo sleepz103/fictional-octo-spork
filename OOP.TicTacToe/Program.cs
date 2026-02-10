@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-            ProceduralGame();
+            GameController gameController = new GameController();
+            gameController.StartGame();
         }
         static void DisplayBoard(char[] symbolsPlaced)
         {
