@@ -8,6 +8,7 @@ namespace OOP.TicTacToe
     {
         public void ShowBoard(Board board)
         {
+            Console.Clear();
             char[] cells = board.GetCells();
 
             Console.WriteLine(" {0} | {1} | {2} ", cells[0], cells[1], cells[2]);
