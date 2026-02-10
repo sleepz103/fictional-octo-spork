@@ -426,4 +426,4 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
-/OOP.TicTacToe/.github/copilot-instructions.md
+copilot-instructions.md
