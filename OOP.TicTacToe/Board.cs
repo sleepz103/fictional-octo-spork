@@ -33,7 +33,7 @@ namespace OOP.TicTacToe
 
         public char[] GetCells()
         {
-            return _cells;
+            return (char[])_cells.Clone();
         }
     }
 }
