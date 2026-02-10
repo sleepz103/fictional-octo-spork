@@ -6,6 +6,33 @@ namespace OOP.TicTacToe
 {
     public class Board
     {
+        private char[] _cells = new char[9];
 
+        public Board()
+        {
+            for (int i = 0; i < _cells.Length; i++)
+            {
+                _cells[i] = ' ';
+            }
+        }
+
+        public bool IsCellAvailable(int position)
+        {
+            if (_cells[position] != ' ')
+            {
+                return false;
+            }
+            return true;
+        }
+
+        public void PlaceSymbol(int position, char symbol)
+        {
+            _cells[position] = symbol;
+        }
+
+        public char[] GetCells()
+        {
+            return _cells;
+        }
     }
 }
