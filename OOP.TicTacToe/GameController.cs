@@ -80,15 +80,7 @@ namespace OOP.TicTacToe
 
         public bool CheckDraw()
         {
-            int filledCells = 0;
-            foreach (char cell in _board.GetCells())
-            {
-                if (cell != ' ')
-                {
-                    filledCells++;
-                }
-            }
-            return filledCells == FIELD_SIZE;
+            return _board.GetCells().All(cell => cell != ' ');
         }
 
         public void SwitchPlayer()
