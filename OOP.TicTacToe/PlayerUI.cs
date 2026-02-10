@@ -8,7 +8,6 @@ namespace OOP.TicTacToe
     {
         private const int MIN_INPUT = 1;
         private const int MAX_INPUT = 9;
-        private int userInput;
         public int GetMove()
         {
             while (true)
